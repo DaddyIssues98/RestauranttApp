@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guiaMontos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.50" />
+
+    <ImageView
+        android:id="@+id/ivLogoRestaurante"
+        android:layout_width="180dp"
+        android:layout_height="90dp"
+        android:contentDescription="Logo del restaurante"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo_restaurant"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:id="@+id/ivPastelChoclo"
+        android:layout_width="110dp"
+        android:layout_height="85dp"
+        android:layout_marginTop="20dp"
+        android:contentDescription="Pastel de Choclo"
+        android:scaleType="centerCrop"
+        android:src="@drawable/pastel_choclo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivLogoRestaurante" />
+
+    <TextView
+        android:id="@+id/tvNombrePastel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Pastel de Choclo"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ivPastelChoclo"
+        app:layout_constraintTop_toTopOf="@id/ivPastelChoclo" />
+
+
+    <TextView
+        android:id="@+id/tvEtiquetaCantPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Cant."
+        android:textColor="#424242"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tvNombrePastel"
+        app:layout_constraintTop_toBottomOf="@id/tvNombrePastel" />
+
+
+    <EditText
+        android:id="@+id/etCantidadPastel"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:gravity="center"
+        android:inputType="number"
+        android:maxLength="3"
+        android:text="0"
+        android:textSize="14sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvEtiquetaCantPastel"
+        app:layout_constraintStart_toEndOf="@id/tvEtiquetaCantPastel" />
+
+
+    <TextView
+        android:id="@+id/tvSubtotalPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="$0"
+        android:textColor="#212121"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@id/tvNombrePastel"
+        app:layout_constraintTop_toBottomOf="@id/etCantidadPastel" />
+
+
+    <ImageView
+        android:id="@+id/ivCazuela"
+        android:layout_width="110dp"
+        android:layout_height="85dp"
+        android:layout_marginTop="20dp"
+        android:contentDescription="Cazuela"
+        android:scaleType="centerCrop"
+        android:src="@drawable/cazuela"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivPastelChoclo" />
+
+
+    <TextView
+        android:id="@+id/tvNombreCazuela"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Cazuela"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ivCazuela"
+        app:layout_constraintTop_toTopOf="@id/ivCazuela" />
+
+
+    <TextView
+        android:id="@+id/tvEtiquetaCantCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Cant."
+        android:textColor="#424242"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tvNombreCazuela"
+        app:layout_constraintTop_toBottomOf="@id/tvNombreCazuela" />
+
+
+    <EditText
+        android:id="@+id/etCantidadCazuela"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:gravity="center"
+        android:inputType="number"
+        android:maxLength="3"
+        android:text="0"
+        android:textSize="14sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvEtiquetaCantCazuela"
+        app:layout_constraintStart_toEndOf="@id/tvEtiquetaCantCazuela" />
+
+
+    <TextView
+        android:id="@+id/tvSubtotalCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="$0"
+        android:textColor="#212121"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@id/tvNombreCazuela"
+        app:layout_constraintTop_toBottomOf="@id/etCantidadCazuela" />
+
+    <!-- Fila: Total Comida -->
+    <TextView
+        android:id="@+id/tvEtiquetaComida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Comida"
+        android:textColor="#212121"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@id/tvEtiquetaPropina"
+        app:layout_constraintEnd_toStartOf="@id/guiaMontos" />
+
+    <TextView
+        android:id="@+id/tvMontoComida"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        android:textColor="#212121"
+        android:textSize="15sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvEtiquetaComida"
+        app:layout_constraintStart_toEndOf="@id/guiaMontos" />
+
+
+    <Switch
+        android:id="@+id/swIncluirPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:checked="true"
+        app:layout_constraintBottom_toTopOf="@id/tvEtiquetaTotal"
+        app:layout_constraintEnd_toStartOf="@id/tvEtiquetaPropina" />
+
+    <TextView
+        android:id="@+id/tvEtiquetaPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="12dp"
+        android:text="Propina"
+        android:textColor="#212121"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/swIncluirPropina"
+        app:layout_constraintEnd_toStartOf="@id/guiaMontos"
+        app:layout_constraintTop_toTopOf="@id/swIncluirPropina" />
+
+    <TextView
+        android:id="@+id/tvMontoPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        android:textColor="#212121"
+        android:textSize="15sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvEtiquetaPropina"
+        app:layout_constraintStart_toEndOf="@id/guiaMontos" />
+
+
+    <TextView
+        android:id="@+id/tvEtiquetaTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="TOTAL"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guiaMontos" />
+
+    <TextView
+        android:id="@+id/tvMontoTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@id/tvEtiquetaTotal"
+        app:layout_constraintStart_toEndOf="@id/guiaMontos" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
